@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=WiFi Heatmap
-Comment=One line on what it does
+Comment=3D WiFi signal coverage heatmap with real RSSI measurements
 Exec=wifiheatmap %f
 Icon=wifiheatmap
 Terminal=false

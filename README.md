@@ -90,3 +90,9 @@ reads real Wi-Fi data via `netsh wlan` (live scan every 8 s, `R` to rescan).
 Session data is saved to `%APPDATA%\WiFiHeatmap\session.json`.
 
 Rebuild on Linux with `windows/build.sh` (requires `mingw-w64-gcc`).
+
+## Linux AppImage
+
+`dist/wifiheatmap-x86_64.AppImage` (rebuilt with `packaging/build-appimage.sh`)
+bundles Qt 6 and its QML modules/plugins. On systems without `libfuse2`, run
+it with `./wifiheatmap-x86_64.AppImage --appimage-extract-and-run`.
