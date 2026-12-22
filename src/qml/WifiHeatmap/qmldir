@@ -1,0 +1,3 @@
+module WifiHeatmap
+depends QtQuick 2.0
+typeinfo wifiheatmap.qmltypes

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=WiFi Heatmap
+Comment=One line on what it does
+Exec=wifiheatmap %f
+Icon=wifiheatmap
+Terminal=false
+Categories=Utility;
+StartupWMClass=wifiheatmap

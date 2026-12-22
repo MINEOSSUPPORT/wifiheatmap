@@ -1,0 +1,28 @@
+import QtQuick.tooling 1.2
+
+Module {
+    name: "WifiHeatmap"
+    Component {
+        name: "CoverageView"
+        defaultProperty: "data"
+        prototype: "QQuickPaintedItem"
+        exports: ["WifiHeatmap/CoverageView 1.0"]
+        Property { name: "heatmapPoints"; type: "QVariantList" }
+        Property { name: "accessPoints"; type: "QVariantList" }
+        Property { name: "samples"; type: "QVariantList" }
+        Property { name: "currentFloor"; type: "int" }
+        Property { name: "floorCount"; type: "int" }
+        Property { name: "buildingWidth"; type: "double" }
+        Property { name: "buildingDepth"; type: "double" }
+        Property { name: "floorHeight"; type: "double" }
+        Property { name: "roofHeight"; type: "double" }
+        Property { name: "yaw"; type: "double" }
+        Property { name: "pitch"; type: "double" }
+        Property { name: "zoom"; type: "double" }
+        Property { name: "accent"; type: "QColor" }
+        Property { name: "background"; type: "QColor" }
+        Property { name: "panelColor"; type: "QColor" }
+        Property { name: "wallColor"; type: "QColor" }
+        Property { name: "textColor"; type: "QColor" }
+    }
+}

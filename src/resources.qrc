@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/">
+    <file>Main.qml</file>
+    <file alias="wifiheatmap.svg">../share/wifiheatmap.svg</file>
+    <file>i18n/en.json</file>
+    <file>i18n/da.json</file>
+  </qresource>
+</RCC>
