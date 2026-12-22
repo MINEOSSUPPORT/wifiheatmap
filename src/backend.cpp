@@ -143,7 +143,7 @@ void Backend::selectSample(double x, double y, int floor) {
 
 QString Backend::floorName(int floor) const {
     switch (floor) {
-    case 0: return tr("Ground floor");
+    case 0: return tr("Basement");
     case 1: return tr("1st floor");
     case 2: return tr("Attic");
     default: return tr("Floor %1").arg(floor);

@@ -27,7 +27,7 @@ void WifiModel::resetDefaults() {
     box.band = QStringLiteral("5 GHz");
     box.x = 5.0; // middle of 10x10
     box.y = 5.0;
-    box.floor = 0; // EG
+    box.floor = 1; // 1st floor (basement is floor 0)
     box.active = true;
 
     AccessPoint rep;
@@ -39,7 +39,7 @@ void WifiModel::resetDefaults() {
     rep.band = QStringLiteral("5 GHz");
     rep.x = 8.0;
     rep.y = 8.0;
-    rep.floor = 2; // Dachboden (3rd level, index 2)
+    rep.floor = 2; // Attic / Dachboden (top level, index 2)
     rep.active = true;
 
     m_aps = {box, rep};

@@ -9,7 +9,7 @@ readings from NetworkManager (`nmcli`), plus your own on-site measurements.
 ## What it does
 
 - **3D building coverage**: isometric 3D view of a 3-floor building
-  (10 × 10 m per floor, 2.5 m each) with a saddle roof. Rotate with left-drag,
+  (10 × 10 m per floor, 2.5 m each: basement, 1st floor, attic) with the saddle roof on top. Rotate with left-drag,
   zoom with the scroll wheel, switch floors with `1`/`2`/`3`.
 - **Computed RF heatmap**: log-distance path loss with per-floor attenuation,
   computed from the placed access points. Clearly a model — not invented
@@ -23,8 +23,8 @@ readings from NetworkManager (`nmcli`), plus your own on-site measurements.
   the more points you measure.
 - **Live network panel**: currently connected SSID, signal dBm/percent, band,
   channel, rate, plus nearby networks sorted by signal strength.
-- **Generic**: works with any Wi-Fi network; default APs reflect a typical
-  FRITZ!Box ground-floor + attic repeater setup and are fully editable.
+- **Generic**: works with any Wi-Fi network; default APs place the FRITZ!Box in the middle of the 1st floor and the
+  repeater on the attic (top floor); both are fully editable.
 - **Sessions**: AP positions, samples, floor and view options are saved
   atomically to `~/.config/wifiheatmap/session.json`.
 - **No fake data**: if Wi-Fi is unavailable, the app says so clearly instead of
@@ -79,3 +79,14 @@ Design and RF ideas were informed by open-source projects including
 [WifiScannerLinux](https://github.com/dl5rcw/WifiScannerLinux),
 [QWi-Fi](https://github.com/oclay1st/QWi-Fi) and
 [Y-Fi](https://github.com/Antonovvv/Y-Fi).
+
+## Windows version
+
+A standalone Windows build is available at `windows/wifiheatmap.exe` (also copied
+to `~/Desktop/wifiheatmap.exe` on this machine). It is a single 64-bit `.exe`
+with no extra runtime or installer needed — just copy it to your Windows PC and
+double-click. It uses the same 3-floor + saddle-roof model and RF heatmap, and
+reads real Wi-Fi data via `netsh wlan` (live scan every 8 s, `R` to rescan).
+Session data is saved to `%APPDATA%\WiFiHeatmap\session.json`.
+
+Rebuild on Linux with `windows/build.sh` (requires `mingw-w64-gcc`).

@@ -86,7 +86,7 @@ QPointF CoverageView::project(const Point3 &p) const {
     const double ry = (p.x - m_buildingWidth / 2.0) * std::sin(a) + (p.y - m_buildingDepth / 2.0) * std::cos(a);
     const double b = m_pitch * M_PI / 180.0;
     const double screenX = rx;
-    const double screenY = -p.z * std::cos(b) + ry * std::sin(b);
+    const double screenY = p.z * std::cos(b) + ry * std::sin(b);
     const double span = std::max(m_buildingWidth, m_buildingDepth) * 1.5 + m_floorCount * m_floorHeight;
     const double scale = std::min(width(), height()) / span * m_zoom;
     return QPointF(width() / 2.0 + screenX * scale,
